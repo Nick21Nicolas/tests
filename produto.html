@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produto - EP Control</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">EP Control</h1>
+                <nav class="nav">
+                    <a href="index.html" class="nav-link">Início</a>
+                    <a href="index.html#about" class="nav-link">Quem Somos</a>
+                    <a href="index.html#products" class="nav-link">Produtos</a>
+                    <a href="login.html" class="nav-link">Login</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="product-main">
+        <div class="container">
+            <div id="product-detail" class="product-detail">
+                <!-- Produto será inserido dinamicamente via JavaScript -->
+            </div>
+            <div id="product-error" class="product-error" style="display: none;">
+                <h2>Produto não encontrado</h2>
+                <p>O produto que você está procurando não existe ou foi removido.</p>
+                <a href="index.html#products" class="btn btn-primary">Ver todos os produtos</a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EP Control. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
